@@ -2,66 +2,156 @@
 <html>
 <head>
   <title>FF Tournament Pro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
 
   <style>
     body {
       margin: 0;
-      font-family: Arial;
-      background: linear-gradient(black, #1a001a);
+      font-family: 'Orbitron', sans-serif;
+      background: radial-gradient(circle, #0f172a, #020617);
       color: white;
-      text-align: center;
     }
 
-    h1 {
-      color: #ff00ff;
-    }
-
-    img {
-      width: 250px;
-      margin: 10px;
-      border-radius: 10px;
-    }
-
-    .btn {
-      background: linear-gradient(45deg, purple, pink);
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
       padding: 15px 30px;
-      color: white;
+      background: #020617;
+    }
+
+    header h1 {
+      color: #a855f7;
+    }
+
+    .download-top {
+      background: #a855f7;
+      padding: 10px 20px;
+      border-radius: 8px;
       text-decoration: none;
-      font-size: 20px;
-      border-radius: 10px;
-      display: inline-block;
+      color: white;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero img {
+      width: 140px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px #a855f7;
+    }
+
+    .hero h2 {
+      font-size: 35px;
       margin-top: 20px;
     }
 
-    .box {
-      background: #111;
-      margin: 20px;
-      padding: 20px;
+    .btn {
+      display: inline-block;
+      padding: 15px 35px;
+      margin-top: 20px;
+      background: linear-gradient(45deg, #a855f7, #9333ea);
+      color: white;
+      text-decoration: none;
+      border-radius: 12px;
+      font-size: 20px;
+      box-shadow: 0 0 15px #a855f7;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.1);
+    }
+
+    .section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 25px;
       border-radius: 15px;
+      box-shadow: 0 0 15px rgba(168,85,247,0.3);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .screens img {
+      width: 250px;
+      margin: 10px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px #9333ea;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      color: gray;
     }
   </style>
 </head>
 
 <body>
 
-  <h1>🔥 FF Tournament Pro</h1>
+<header>
+  <h1>FF Pro</h1>
+  <a class="download-top" href="#" onclick="alert('APK Coming Soon')">Download</a>
+</header>
 
-  <img src="logo.png">
+<section class="hero">
+  <img src="logo.png" alt="App Logo">
 
-  <div class="box">
-    <h2>Play Tournament & Win Real Cash 💰</h2>
-    <p>Only for Real Gamers 😎</p>
-  </div>
+  <h2>🔥 Play Tournament & Win Real Cash 💰</h2>
+  <p>India's Best Free Fire Tournament Platform</p>
 
-  <h2>📱 App Screenshots</h2>
-  <img src="ss1.png">
-  <img src="ss2.png">
-
-  <br>
-
-  <a class="btn" href="app.apk" download>
-    ⬇ Download App
+  <a class="btn" href="#" onclick="alert('APK Coming Soon')">
+    ⬇️ Download Now
   </a>
+</section>
+
+<section class="section">
+  <h2>⚡ Features</h2>
+
+  <div class="features">
+    <div class="card">🎮 Daily Matches</div>
+    <div class="card">💰 Real Cash Win</div>
+    <div class="card">⚡ Fast Join</div>
+    <div class="card">🔐 Secure System</div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>📱 Screenshots</h2>
+
+  <div class="screens">
+    <img src="ss1.png" alt="Screenshot 1">
+    <img src="ss2.png" alt="Screenshot 2">
+  </div>
+</section>
+
+<section class="section">
+  <h2>🚀 Why Choose Us?</h2>
+  <p>Trusted by 10,000+ Players | Instant Withdraw | 24/7 Support</p>
+</section>
+
+<footer>
+  © 2026 FF Tournament Pro
+</footer>
 
 </body>
 </html>
